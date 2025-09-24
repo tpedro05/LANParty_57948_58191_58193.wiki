@@ -7,4 +7,5 @@ O software deve ainda permitir a consulta dos resultados de cada torneio, em tem
 
 ### Links ###
 > [Utilizadores](../wiki/Lista-de-Utilizadores)
+
 > [Funcionalidades](../wiki/Lista-de-Funcionalidades)
