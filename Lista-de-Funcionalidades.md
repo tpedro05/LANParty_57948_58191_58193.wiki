@@ -22,5 +22,5 @@
     * `adicionar_patrocinador`, acessível para Patrocinadores (editar), visível por todos
     * Patrocinadores adicionam o seu patrocínio à página de uma equipa que patrocinem.
 
-### Links ###
+**Links**
 > [Voltar atrás](../wiki/Home)
