@@ -3,5 +3,5 @@
 - Organizadores (Admins)
 - Programadores
 
-** Links ** 
+**Links**
 [Voltar atrás](../wiki/Home)
