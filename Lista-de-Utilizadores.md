@@ -2,3 +2,6 @@
 - Participantes/Jogadores
 - Organizadores (Admins)
 - Programadores
+
+### Links ###
+[Voltar atrás](../wiki/Home)
