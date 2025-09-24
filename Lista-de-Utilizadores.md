@@ -4,4 +4,4 @@
 - Programadores
 
 **Links**
-.... [Voltar atrás](../wiki/Home)
+....[Voltar atrás](../wiki/Home)
