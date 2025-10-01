@@ -1,7 +1,7 @@
 - Funcionais
     * Identificador único para jogadores
     * Nome único para equipas
-    * Verificaçao geral de noems obcenos
+    * Verificaçao geral de nomes obcenos
     * _Brackets_ e resultados de partidas disponíveis em tempo real
 - Não Funcionais
     * Interface feita com Figma
