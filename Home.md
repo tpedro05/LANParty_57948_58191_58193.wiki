@@ -9,3 +9,5 @@ O software deve ainda permitir a consulta dos resultados de cada torneio, em tem
 > [Utilizadores](../wiki/Lista-de-Utilizadores)
 
 > [Funcionalidades](../wiki/Lista-de-Funcionalidades)
+
+> [Restrições do Sistema](../wiki/Restricoes-Sistema)
