@@ -6,7 +6,7 @@
 - Não Funcionais
     * Interface feita com Figma
     * Aplicação Web (HTML, JS, CSS, PHP)
-    * API para pagamentos online (inscrição em torneios)
+    * API, _stripe_, para pagamentos online (inscrição em torneios)
     * Base de dados em SQL para guardar informações de _login_ de utilizadores
 
 **Links**
