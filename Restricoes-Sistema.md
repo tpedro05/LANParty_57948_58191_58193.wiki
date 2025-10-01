@@ -1,8 +1,13 @@
 - Funcionais
-    * aaaa
+    * Identificador único para jogadores
+    * Nome único para equipas
+    * Verificaçao geral de noems obcenos
+    * 
 - Não Funcionais
-    * bbbb
-
+    * Interface feita com Figma
+    * Aplicação Web (HTML, JS, CSS, PHP)
+    * API para pagamentos online (inscrição em torneios)
+    * Base de dados em SQL para guardar informações de _login_ de utilizadores
 
 **Links**
 > [Voltar atrás](../wiki/home)
