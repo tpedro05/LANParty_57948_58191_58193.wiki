@@ -11,6 +11,7 @@ O software deve ainda permitir a consulta dos resultados de cada torneio, em tem
 > [Funcionalidades](../wiki/Lista-de-Funcionalidades)
 
 > [Restrições](../wiki/Restrições)
+
 **Links (Práticas 4)**
 
 > [Requisitos de Utilizador](../wiki/Requisitos-de-Utilizador)
