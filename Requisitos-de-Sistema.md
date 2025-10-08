@@ -13,4 +13,4 @@
 
 2.3. ESpectadores podem ver que partidas estão a decorrer, e que jogadores estão em cada equipa, bem como o resultado de cada partida (funcionalidade universal).
 
-3.1. Depois de um jogador se autenticar no sistema, deve poder preencher um _form_ para se inscrever/criar uma equipa.
+3.1. Depois de um jogador se autenticar no sistema, deve poder preencher um _form_ para se inscrever/criar uma equipa, e inscrever-se num torneio a decorrer - que está presente na base de dados.
