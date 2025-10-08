@@ -12,3 +12,5 @@
 4. Jogadores devem conseguir inscrever-se no torneio.
 
 5. Patrocinadores devem poder adicionar o seu patrocínio á página da equipa.
+
+6. Administradores devem poder gerir os outros utilizadores.
