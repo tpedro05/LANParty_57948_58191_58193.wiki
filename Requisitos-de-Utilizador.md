@@ -3,11 +3,12 @@
 
 **Requisitos**
 
+1. Utlilizadores são sepadados em três categorias, jogadores, espectadores e administradores.
 
-1. Espectadores devem poder ver o resultado de cada partida em tempo real.
+2. Todos os utilizadores devem poder ver o resultado de cada partida em tempo real.
 
-2. Espectadores devem poder consultar as equipas que participam no torneio.
+3. Espectadores devem poder consultar as jogadores e equipas que participam no torneio.
 
-3. Jogadores devem conseguir inscrever-se no torneio.
+4. Jogadores devem conseguir inscrever-se no torneio.
 
-4. Patrocinadores devem poder adicionar o seu patrocínio á página da equipa.
+5. Patrocinadores devem poder adicionar o seu patrocínio á página da equipa.
