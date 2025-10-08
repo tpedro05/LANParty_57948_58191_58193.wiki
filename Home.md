@@ -10,4 +10,4 @@ O software deve ainda permitir a consulta dos resultados de cada torneio, em tem
 
 > [Funcionalidades](../wiki/Lista-de-Funcionalidades)
 
-> [Restrições de Sistema](../wiki/Restricoes-Sistema)
+> [Requisitos](../wiki/Requisitos)
