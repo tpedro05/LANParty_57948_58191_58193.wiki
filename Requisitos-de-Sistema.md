@@ -8,10 +8,8 @@
 1.2. Espectadores são aqueles que não estejam autenticados na plataforma, logo não têm acesso à maioria das funcionalidades exeto a visualização do placar e itinerário.
 
 1.3. Jogadores são os utilizadores que a algum ponto se registaram na plataforma, tendo acesso às funções dos espectadores, da criação de equipas.
-
-1.3.1. A ação de registo é oferecida aos utilizadores assim que entram no sistema, dando aos mesmos a escolha de se tornarem em potenciais jogadores ou apenas espectadores.
-
-1.3.2. A função de registo será acompanhada da criação, e uso, de uma base dados. Nela serão guardados os dados dos jogadores, equipas resultados, colocações e A PUTA DA SCHEDULE. (adicionar aqui tudo o que for variavél)
+> 1.3.1. A ação de registo é oferecida aos utilizadores assim que entram no sistema, dando aos mesmos a escolha de se tornarem em potenciais jogadores ou apenas espectadores.
+> 1.3.2. A função de registo será acompanhada da criação, e uso, de uma base dados. Nela serão guardados os dados dos jogadores, equipas resultados, colocações e A PUTA DA SCHEDULE. (adicionar aqui tudo o que for variavél)
 
 1.4. Tem de haver distinção entre utilizadores, com previlégios/funcionalidades diferentes.
 
@@ -23,6 +21,6 @@
 
 5.1. O jogador que criou a equipa poderá adicionar o seu patrocionador à página da sua equipa.
 
-6.1. Os admistradores possuem as permissões mais altas no sistema, e também alterar  
-6.1.1. Essas permissões consistêm poder _remover ou alterar informação_ dos jogadores e das equipas.
-6.1.2. Modificar os dados dos torneios em tempo real.
+6.1. Os admistradores possuem as permissões mais altas no sistema.
+> 6.1.1. Essas permissões consistêm poder _remover ou alterar informação_ dos jogadores e das equipas.
+> 6.1.2. Modificar os dados dos torneios em tempo real.
