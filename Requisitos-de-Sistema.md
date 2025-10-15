@@ -15,6 +15,8 @@
 
 1.4. Tem de haver distinção entre utilizadores, com previlégios/funcionalidades diferentes.
 
+1.5. Os organizadores são os admistradores do sistema.
+
 2.1. Todos os utilizadores têm as mesmas permissões que os espectadores.
 
 3.1. Espectadores devem poder ver que partidas estão a decorrer, e que jogadores estão em cada equipa, bem como o resultado de cada partida (funcionalidade universal).
