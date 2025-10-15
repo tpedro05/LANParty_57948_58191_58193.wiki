@@ -7,5 +7,3 @@ Para se inscrever no torneio, o jogador têm que criar uma equipa ou juntar-se a
 Na criação da equipa o unico método de pagamento é realizado por uma API, _stripe_.
 A informação que decorre nos torneios deve ser atualizada pelos admistradores.
   
-**Links**
-> [Voltar atrás](../wiki/home)
