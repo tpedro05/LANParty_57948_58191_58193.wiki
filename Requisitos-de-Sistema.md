@@ -3,7 +3,7 @@
 
 **Requisitos**
 
-1.1. Há 3 tipos de utilizadores: Jogadores, Espectadores e Organizadores.
+1.1. Há 3 tipos de utilizadores: Jogadores, Espectadores e Admistradores.
 
 1.2. Espectadores são aqueles que não estejam autenticados na plataforma, logo não têm acesso à maioria das funcionalidades exeto a visualização do placar e itinerário.
 
