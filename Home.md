@@ -19,3 +19,7 @@ O software deve ainda permitir a consulta dos resultados de cada torneio, em tem
 > [Requisitos de Sistema](../wiki/Requisitos-de-Sistema)
 
 > [Requisitos Não Funcionais](../wiki/Requisitos-Não-Funcionais)
+
+**Links (Prática 5)**
+
+> [_User Stories_](../wiki/User-Stories)
