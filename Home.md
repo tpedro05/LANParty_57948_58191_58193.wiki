@@ -23,3 +23,7 @@ O software deve ainda permitir a consulta dos resultados de cada torneio, em tem
 **Links (Prática 5)**
 
 > [_User Stories_](../wiki/User-Stories)
+
+**Links (Prática 6)**
+
+> [_Use Cases_](../wiki/Use-Cases)
