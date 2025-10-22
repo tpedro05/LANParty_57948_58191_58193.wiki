@@ -11,7 +11,7 @@
 
   1.3.1. A ação de registo é oferecida aos utilizadores assim que entram no sistema, dando aos mesmos a escolha de se tornarem em potenciais jogadores ou apenas espectadores.
 
-  1.3.2. A função de registo será acompanhada da criação, e uso, de uma base dados. Nela serão guardados os dados dos jogadores, equipas resultados, colocações e A PUTA DA SCHEDULE. (adicionar aqui tudo o que for variavél)
+  1.3.2. A função de registo será acompanhada da criação, e uso, de uma base dados. Nela serão guardados os dados dos jogadores, equipas resultados, colocações e os _brackets_ dos torneios, i.e. as partidas a ocorrer. (adicionar aqui tudo o que for variavél)
 
 1.4. Tem de haver distinção entre utilizadores, com previlégios/funcionalidades diferentes.
 
