@@ -19,7 +19,7 @@
     - **Atores principais**: todos
     - **Comportamento normal**
         - Atores acedem à página de autenticação do serviço
-        - Atores autenticam-se com o seu utilizadores
+        - Atores autenticam-se com o seu utilizador
     - **Comportamento alternativo**
         - Caso o ator não faça autenticação, é considerado espectador, e tem menos funcionalidades disponíveis
         - Caso o ator se autenticar, pode ser um jogador, ou patrocinador, ou administrador
