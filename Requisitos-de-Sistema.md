@@ -23,7 +23,11 @@
 
 4.1. Depois de um jogador se autenticar no sistema, deve poder preencher um _form_ para se inscrever/criar uma equipa, e inscrever-se num torneio a decorrer - que está presente na base de dados.
 
-5.1. O jogador que criou a equipa poderá adicionar o seu patrocionador à página da sua equipa.
+5.1. O Patrocinador pode patrocinar quaisqueres equipas com a permissão de um admistrador.
+
+5.1.1. O Patrocinador preenche um formulário com as informações necessárias para patrocinar as equipas que dejesa.
+
+5.1.2. Os admistradores irão aprovar o patrocinio, de acordo com o formulário preenchido. 
 
 6.1. Os admistradores possuem as permissões mais altas no sistema.
 
