@@ -49,7 +49,9 @@
     - **Comportamento alternativo**
        - Caso o ator não pague a taxa de inscrição no prazo fornecido, não é realizada a inscrição.
        - Dependendo do tipo de torneio inscrito o valor da taxa pode variar.
-**tem de ser jogador; relação _include_ para _use case_ 1.**
+ 
+ **tem de ser jogador; relação _include_ para _use case_ 1.**
+
 4. Inscrição em Torneios
     - **Atores principais**: Jogadores
     - **Comportamento normal**
@@ -113,4 +115,5 @@
       - Caso o patrocino não é aceite, não é realizada qualquer ação.
       - Caso o patrocinio seja aceite, é adicionado à página de informações do participante.
       - Caso o ator deseja remover um patrocinio já aceite, é possível realizar essa ação
- **tem de ser jogador; relação _include_ para _use case_ 1; relação _extends_ para _use case_ 4**
+
+**tem de ser jogador; relação _include_ para _use case_ 1; relação _extends_ para _use case_ 4**
