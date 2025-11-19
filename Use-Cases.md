@@ -21,12 +21,12 @@
 
 ### Descrição de _use cases_
 1. Registro
-    -**Atores principais**: Jogadores
-    -**Comportamento normal**
+    - **Atores principais**: Jogadores
+    - **Comportamento normal**
       - O Ator acede à página de Registro
       - O Ator preenche as informações necessárias para o registro
       - O Ator cria um utilizador
-    -**Comportamento alternativo**
+    - **Comportamento alternativo**
       - Caso o ator não preencheu todos os campos necessários ou alguma informação é imprópria/inválida, o utilizador não é criado
       - Um admistrador pode gerir a conta de um jogador, modificar e eliminar a conta.
       - Um admistrador pode promover utilizador para admistrador. 
